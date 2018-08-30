@@ -12,4 +12,4 @@ Descriptions of code are as follows
 
 * `dev.cc`: program to run algorithm chain. geared to operate on fixed test-data sample for now. Go to `testdata` folder in the larflow repo for a script that will help you download the testdata inputs
 * `ContourTools`: centers around a 2D, single-plane algorithm that clusters charge into "straightest line segments" by using contour analysis, namely defect detection.
-* `FlowContourMatch`: uses `larflow` network input and `countour` clustering algo to define the 3D position for either pixels or hits on the Y plane.
+* [`FlowContourMatch`](https://github.com/NuTufts/larflow/wiki/FlowContourMatch): uses `larflow` network input and `countour` clustering algo to define the 3D position for either pixels or hits on the Y plane.
