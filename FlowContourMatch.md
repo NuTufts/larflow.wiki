@@ -5,7 +5,7 @@ Notes on FlowContourMatch
 Goal is to define 3D space points for every pixel or hit on the Y-plane.
 (We can later extend for U and V plane pixels/hits -- but code does not prepare for this at all right now.)
 
-# Intended Output of Algorithm
+## Intended Output of Algorithm
 
 The primary output of the algorithm is a `vector<FlowMatchHit3D>`. It inherits from vector<float> and is intended to have 3 elements: (x,y,z).
 
