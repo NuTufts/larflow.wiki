@@ -48,6 +48,7 @@ The algorithm that form these hits will make a ROOT TTree to store development v
 * Endpoint/Track/Shower labels for each subregion from the endpoint ssnet.
 * Infill predictions for each subregion from the infill CNN
 * vector<larlite::hit>: can come from hit-finder's like larsoft's `gaushit`. Can also make fake hits that represent above threshold pixels. Use `larflow::FlowContourMatch::makeHitsFromWholeImagePixels` to make this vector of pixel-based hits.
+* contour clusters for each plane, from `ContourClusterAlgo`
 
 # Algorithm Description
 
