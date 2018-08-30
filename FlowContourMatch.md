@@ -36,9 +36,8 @@ The primary output of the algorithm is a `vector<FlowMatchHit3D>`. It inherits f
   };
 ```
 
-Other information is stored for use by the downstream clustering algorithms. 
-The intention is to primarily keep only useful info for downstream algos. 
-Information to help study performance or decision is intended to be minimal. 
+Other information is stored for use by the next algorithms, which are clusterings. 
+The intention is to primarily keep only useful info for these algos and to avoid retaining variables only useful for studying the performance or visualizing how decisions were made. 
 The algorithm that form these hits will make a ROOT TTree to store development variables.
 
 ## Inputs
